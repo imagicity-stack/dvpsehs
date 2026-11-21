@@ -13,7 +13,7 @@ import { programs, aDayInLife } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Our Classes & Curriculum",
   description:
-    "From Play to Upper Kindergarten, explore Drona Valley's play-based early-years curriculum — phonics, numeracy, STEM, art, music and outdoor discovery for ages 2–6.",
+    "From Play to Upper Kindergarten, explore Elden Heights' play-based early-years curriculum — phonics, numeracy, STEM, art, music and outdoor discovery for ages 2–6.",
   alternates: { canonical: "/programs" },
 };
 

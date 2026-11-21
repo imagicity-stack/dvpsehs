@@ -1,8 +1,8 @@
 {
-  "name": "drona-valley-public-school",
+  "name": "elden-heights-pre-primary",
   "version": "1.0.0",
   "private": true,
-  "description": "Drona Valley Public School — the Early Years wing of The Elden Heights School. Powered by Duniz Eduserv.",
+  "description": "The Elden Heights School Pre-Primary. Run by Abhishtaa Gauri Foundation. Powered by Duniz Eduserv.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -18,7 +18,7 @@ export function Hero() {
         <div className="relative z-10 text-center lg:text-left">
           <span className="inline-flex items-center gap-2.5 rounded-full border border-gold/30 bg-white/60 px-4 py-2 text-[0.72rem] font-bold uppercase tracking-[0.18em] text-crimson shadow-sm backdrop-blur">
             <EldenHeightsCrest className="h-5 w-5" withBanner={false} />
-            An Elden Heights Partnership · Ages 2–6
+            Pre-Primary · Ages 2–6
           </span>
 
           <h1 className="mt-6 font-display text-[2.7rem] font-semibold leading-[1.04] tracking-tight text-balance sm:text-6xl lg:text-[4.1rem]">
@@ -32,9 +32,9 @@ export function Hero() {
           </h1>
 
           <p className="mx-auto mt-6 max-w-xl text-pretty text-lg leading-relaxed text-ink/70 lg:mx-0">
-            Drona Valley has joined hands with{" "}
-            <span className="font-semibold text-crimson">{site.parent}</span> — a proud new partnership bringing
-            a world of warm, luxurious early learning to your child's very first classroom.
+            The pre-primary wing of {site.name}, run by{" "}
+            <span className="font-semibold text-crimson">{site.society}</span>, bringing a world of warm,
+            luxurious early learning to your child's very first classroom.
           </p>
 
           <div className="mt-9 flex flex-col items-center gap-3.5 sm:flex-row lg:justify-start sm:justify-center">
@@ -85,7 +85,7 @@ export function Hero() {
             <div className="relative animate-blob-morph overflow-hidden border-4 border-white shadow-lux-lg" style={{ borderRadius: "42% 58% 58% 42% / 48% 42% 58% 52%" }}>
               <SmartImage
                 src="/images/hero-main.jpg"
-                alt="A joyful child discovering and playing at Drona Valley Public School"
+                alt="A joyful child discovering and playing at The Elden Heights School"
                 tone="gold"
                 priority
                 className="aspect-[4/5] w-full"
@@ -102,7 +102,7 @@ export function Hero() {
             <div className="absolute -right-3 top-5 flex items-center gap-2 rounded-2xl bg-white/90 px-3 py-2 shadow-lux backdrop-blur">
               <EldenHeightsCrest className="h-9 w-9" withBanner={false} />
               <span className="text-[0.62rem] font-bold uppercase leading-tight tracking-wider text-ink/70">
-                Part of the<br />Elden Heights family
+                Run by<br />Abhishtaa Gauri Foundation
               </span>
             </div>
 

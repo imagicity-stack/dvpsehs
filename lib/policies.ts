@@ -20,7 +20,7 @@ export const policies: Record<string, PolicyContent> = {
         id: "who-we-are",
         heading: "Who we are",
         blocks: [
-          { p: `${site.name} is the early-years wing of ${site.parent}, operated with technology and administrative support from ${site.poweredBy}. Our registered campus is at ${fullAddress()}.` },
+          { p: `${site.name} (Pre-Primary) is run by ${site.society}, its parent society, and operated with technology and administrative support from ${site.poweredBy}. Our registered campus is at ${fullAddress()}.` },
           { p: `For any privacy question, or to exercise your rights, contact our office at ${site.generalEmail} or call ${site.phonePrimary}.` },
         ],
       },
@@ -67,7 +67,7 @@ export const policies: Record<string, PolicyContent> = {
         blocks: [
           { p: "We never sell your data. We share it only with:" },
           { list: [
-            `${site.parent}, where your enquiry relates to the wider school or a future transition.`,
+            `${site.society}, the parent society that runs the school, and other wings of ${site.name} where your enquiry relates to the wider school.`,
             `${site.poweredBy} and trusted service providers (such as email and hosting) who process data on our behalf under strict confidentiality.`,
             "Authorities, where we are legally required to do so or to protect a child's safety.",
           ] },
@@ -135,7 +135,7 @@ export const policies: Record<string, PolicyContent> = {
         id: "intellectual-property",
         heading: "Intellectual property",
         blocks: [
-          { p: `All content on this site — including text, graphics, logos, illustrations and the crests of ${site.name} and ${site.parent} — is owned by or licensed to the School and protected by law. You may not copy, reproduce or reuse it without our written permission.` },
+          { p: `All content on this site — including text, graphics, logos, illustrations and the crest of ${site.name} — is owned by or licensed to the School and protected by law. You may not copy, reproduce or reuse it without our written permission.` },
         ],
       },
       {
@@ -221,7 +221,7 @@ export const policies: Record<string, PolicyContent> = {
         blocks: [
           { p: "Classes are intentionally small, so demand can exceed availability. When a class is oversubscribed, we consider, in order:" },
           { list: [
-            "Siblings of current Drona Valley children and children of the wider Elden Heights family.",
+            "Siblings of current Elden Heights children and children of the wider Elden Heights family.",
             "Date of registration (earlier registrations are considered first).",
             "Age-appropriateness for the available cohort.",
           ] },
@@ -244,7 +244,7 @@ export const policies: Record<string, PolicyContent> = {
         id: "transition",
         heading: "Moving on to 'big school'",
         blocks: [
-          { p: `As the early-years wing of ${site.parent}, our graduates enjoy a warm and prioritised pathway into the next stage of schooling. Continuing families benefit from a familiar ethos and a smooth, well-supported transition.` },
+          { p: `As the early-years wing of ${site.name}, our graduates enjoy a warm and prioritised pathway into the next stage of schooling. Continuing families benefit from a familiar ethos and a smooth, well-supported transition.` },
         ],
       },
       {

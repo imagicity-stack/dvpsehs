@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Phone, Mail, MapPin, Clock, Facebook, Instagram, Youtube, ArrowUpRight } from "lucide-react";
-import { DvpsLogo } from "@/components/brand/DvpsLogo";
+import { SchoolLogo } from "@/components/brand/SchoolLogo";
 import { Duniz } from "@/components/brand/Duniz";
 import { EldenHeightsCrest } from "@/components/brand/EldenHeightsLogo";
 import { primaryNav, policyNav, site, fullAddress } from "@/lib/site";
@@ -10,16 +10,16 @@ export function Footer() {
     <footer className="grain relative mt-24 overflow-hidden bg-wine-deep text-ivory/85">
       <div className="h-px w-full bg-gold-sheen opacity-70" />
 
-      {/* Partnership band */}
+      {/* Parent society band */}
       <div className="border-b border-white/10">
         <div className="container-wide flex flex-col items-center gap-5 py-9 text-center md:flex-row md:justify-between md:text-left">
           <div className="flex items-center gap-4">
             <EldenHeightsCrest className="h-16 w-16 shrink-0" withBanner={false} />
             <div>
               <p className="font-display text-lg font-semibold text-ivory">
-                In proud partnership with {site.parent}
+                {site.runBy}
               </p>
-              <p className="font-display text-sm italic text-gold-light/80">“{site.parentMotto}” — from the very first step.</p>
+              <p className="font-display text-sm italic text-gold-light/80">“{site.motto}” — from the very first step.</p>
             </div>
           </div>
           <Link href="/admissions" className="btn-gold text-sm">
@@ -30,7 +30,7 @@ export function Footer() {
 
       <div className="container-wide grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <DvpsLogo invert subline />
+          <SchoolLogo invert subline />
           <p className="mt-5 max-w-sm text-sm leading-relaxed text-ivory/65">{site.description}</p>
           <div className="mt-6 flex items-center gap-3">
             {[
@@ -92,7 +92,7 @@ export function Footer() {
 
       <div className="border-t border-white/10">
         <div className="container-wide flex flex-col items-center justify-between gap-3 py-6 text-xs text-ivory/55 sm:flex-row">
-          <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} {site.name} · {site.society}. All rights reserved.</p>
           <p>
             Powered by <Duniz className="font-semibold text-gold-light" />
           </p>

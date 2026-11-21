@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { Loader2, Lock, Mail, Eye, EyeOff, ShieldCheck, AlertTriangle, ArrowLeft } from "lucide-react";
-import { DvpsMark } from "@/components/brand/DvpsLogo";
+import { EldenHeightsCrest } from "@/components/brand/EldenHeightsLogo";
 import { useAuth } from "@/components/portal/AuthProvider";
 
 export default function PortalLoginPage() {
@@ -42,7 +42,7 @@ export default function PortalLoginPage() {
       <div className="w-full max-w-md">
         <div className="mb-6 text-center">
           <div className="mx-auto mb-5 grid h-16 w-16 place-items-center rounded-2xl bg-ivory/95 shadow-lux">
-            <DvpsMark className="h-11 w-11" />
+            <EldenHeightsCrest className="h-12 w-12" withBanner={false} />
           </div>
           <span className="label-kicker !text-gold-light before:!bg-gold-light/70">Restricted access</span>
           <h1 className="mt-3 font-display text-3xl font-semibold text-ivory">Superadmin Portal</h1>

@@ -131,7 +131,7 @@ export function PolicyArticle({ content }: { content: PolicyContent }) {
             </div>
 
             <div className="mt-8 rounded-3xl bg-gold-light/20 p-5 text-sm text-ink/70 ring-1 ring-gold/30">
-              This policy is published by {site.name}, the early-years wing of {site.parent}, and is reviewed
+              This policy is published by {site.name} (Pre-Primary), run by {site.society}, and is reviewed
               regularly. It is governed by the laws of {site.address.country}. For the version history or a
               printable copy, please contact the school office.
             </div>

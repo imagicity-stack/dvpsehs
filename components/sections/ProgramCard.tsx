@@ -21,7 +21,7 @@ export function ProgramCard({ program }: { program: Program }) {
       <div className="relative">
         <SmartImage
           src={program.img}
-          alt={`${program.name} at Drona Valley`}
+          alt={`${program.name} at Elden Heights`}
           tone={program.tone}
           className="aspect-[16/10] w-full"
         />

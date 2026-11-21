@@ -18,7 +18,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "School Policies",
   description:
-    "Read the policies of Drona Valley Public School — privacy, terms, admissions, safeguarding & child protection, anti-bullying, health & safety, and fees & refunds.",
+    "Read the policies of The Elden Heights School Pre-Primary, run by Abhishtaa Gauri Foundation — privacy, terms, admissions, safeguarding & child protection, anti-bullying, health & safety, and fees & refunds.",
   alternates: { canonical: "/policies" },
 };
 

@@ -11,7 +11,7 @@ import { programs } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Admissions & Registration",
   description:
-    "Register your child at Drona Valley Public School — the joyful early-years wing of The Elden Heights School. Small classes, warm teachers, year-round admissions.",
+    "Register your child at The Elden Heights School Pre-Primary, run by Abhishtaa Gauri Foundation. Small classes, warm teachers, year-round admissions.",
   alternates: { canonical: "/admissions" },
 };
 
@@ -87,7 +87,7 @@ export default function AdmissionsPage() {
               <div className="relative overflow-hidden rounded-[1.8rem] border-4 border-white shadow-lux">
                 <SmartImage
                   src="/images/admissions-welcome.jpg"
-                  alt="A happy child being welcomed at Drona Valley"
+                  alt="A happy child being welcomed at Elden Heights"
                   tone="gold"
                   className="aspect-[16/10] w-full"
                 />
@@ -143,7 +143,7 @@ export default function AdmissionsPage() {
                   <Sparkles className="h-4 w-4 text-gold-dark" /> A seamless next step
                 </p>
                 <p className="mt-1 text-sm text-ink/70">
-                  As the early-years wing of {site.parent}, our graduates enjoy a warm, prioritised pathway into
+                  As the early-years wing of {site.name}, our graduates enjoy a warm, prioritised pathway into
                   Grade 1 — one happy family, all the way through.
                 </p>
               </div>

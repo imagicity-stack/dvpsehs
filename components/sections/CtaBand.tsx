@@ -44,7 +44,7 @@ export function CtaBand({
             <div className="rotate-3 overflow-hidden rounded-[1.8rem] border-4 border-white/90 shadow-lux">
               <SmartImage
                 src="/images/cta-visit.jpg"
-                alt="Parents and child visiting the Drona Valley campus"
+                alt="Parents and child visiting the Elden Heights campus"
                 tone="gold"
                 className="aspect-[4/5] w-full"
               />

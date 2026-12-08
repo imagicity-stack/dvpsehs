@@ -181,7 +181,7 @@ export const faqs: Faq[] = [
   },
   {
     q: "How does my child move on to 'big school'?",
-    a: "Through our partnership with The Elden Heights School, Drona Valley graduates enjoy a warm, prioritised pathway into Grade 1 — and stay with the same family all the way through to Class 12.",
+    a: "As the pre-primary wing of The Elden Heights School, our graduates enjoy a warm, prioritised pathway into Grade 1 — and stay with the same family all the way through to Class 12.",
   },
 ];
 
@@ -197,14 +197,14 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote:
-      "We toured five schools. Drona Valley was the only one where children ran up to show us their work. You can feel the joy the moment you walk in.",
+      "We toured five schools. Elden Heights was the only one where children ran up to show us their work. You can feel the joy the moment you walk in.",
     name: "Vikram & Neha S.",
     relation: "Parents in Nursery",
     color: "bg-sunshine-light",
   },
   {
     quote:
-      "Knowing it's backed by The Elden Heights School gave us real confidence. It feels like the beginning of a long, lovely journey — not just a playschool.",
+      "Knowing it's The Elden Heights School, run by Abhishtaa Gauri Foundation, gave us real confidence. It feels like the beginning of a long, lovely journey — not just a playschool.",
     name: "Farah M.",
     relation: "Mother of a Play-class cutie",
     color: "bg-coral-light",

@@ -11,7 +11,7 @@ import { site, fullAddress } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with Drona Valley Public School. Call, email or send us a message — we'd love to hear from you and show you around our happy campus.",
+    "Get in touch with The Elden Heights School Pre-Primary. Call, email or send us a message — we'd love to hear from you and show you around our happy campus.",
   alternates: { canonical: "/contact" },
 };
 

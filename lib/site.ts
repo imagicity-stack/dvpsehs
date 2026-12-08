@@ -7,24 +7,19 @@
  */
 
 export const site = {
-  name: "Drona Valley Public School",
-  shortName: "Drona Valley",
+  name: "The Elden Heights School",
+  shortName: "Elden Heights",
+  // This site is the early-years (pre-primary) wing of the school.
+  wing: "Pre-Primary",
   tagline: "Where Little Wonders Take Their First Big Steps",
-  // The strategic "parent company" thread woven throughout the site.
-  parent: "The Elden Heights School",
-  parentShort: "Elden Heights",
-  parentUrl: "https://www.eldenheights.org",
-  parentMotto: "Towards Eternal Glory",
+  // The parent society that runs the school.
+  society: "Abhishtaa Gauri Foundation",
+  runBy: "Run by Abhishtaa Gauri Foundation",
+  mainUrl: "https://www.eldenheights.org",
+  motto: "Towards Eternal Glory",
   poweredBy: "Duniz Eduserv",
-  // Framed as a brand-new, proud partnership — the groundwork for the
-  // eventual transition of the Drona Valley identity into Elden Heights.
-  partnership: {
-    label: "In proud partnership with The Elden Heights School",
-    short: "An Elden Heights Partnership",
-    since: 2026,
-  },
   description:
-    "Drona Valley Public School has joined hands with The Elden Heights School — a proud new partnership bringing a world of luxury early learning to curious 2–6 year olds who play, giggle and grow.",
+    "The Elden Heights School Pre-Primary, run by Abhishtaa Gauri Foundation, brings a world of warm, luxury early learning to curious 2–6 year olds who play, giggle and grow.",
   url: "https://vsp.eldenheights.org",
   // Clearly-marked placeholders — replace with the school's real details.
   phonePrimary: "+91 72099 24683",
@@ -33,7 +28,7 @@ export const site = {
   generalEmail: "hello@eldenheights.org",
   whatsapp: "+91 72099 24683",
   address: {
-    line1: "Drona Valley Public School",
+    line1: "The Elden Heights School (Pre-Primary)",
     line2: "Mandir, VishnuPuri",
     city: "Hazaribagh",
     region: "Jharkhand",

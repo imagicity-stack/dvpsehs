@@ -3,7 +3,7 @@ import { AuthProvider } from "@/components/portal/AuthProvider";
 
 export const metadata: Metadata = {
   title: "Superadmin Portal",
-  description: "Restricted access — Drona Valley Public School superadmin portal.",
+  description: "Restricted access — The Elden Heights School superadmin portal.",
   // Keep the portal out of search engines and social previews entirely.
   robots: { index: false, follow: false, nocache: true },
 };

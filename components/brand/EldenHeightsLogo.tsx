@@ -15,7 +15,7 @@ export function EldenHeightsCrest({
   return (
     <BrandImg
       src="/images/ehs.png"
-      alt={`${site.parent} crest — ${site.parentMotto}`}
+      alt={`${site.name} crest — ${site.motto}`}
       className={className}
       fallback={<EldenHeightsCrestArt className={className} withBanner={withBanner} />}
     />
@@ -40,7 +40,7 @@ function EldenHeightsCrestArt({
       viewBox="0 0 220 250"
       className={className}
       role="img"
-      aria-label={`${site.parent} crest — ${site.parentMotto}`}
+      aria-label={`${site.name} crest — ${site.motto}`}
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >

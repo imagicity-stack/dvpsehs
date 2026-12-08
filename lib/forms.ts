@@ -16,7 +16,7 @@ export const contactSubjects = [
   "Schedule a campus visit",
   "Fees & payments",
   "Existing parent / current student",
-  "Careers at Drona Valley",
+  "Careers at Elden Heights",
   "Something else",
 ] as const;
 

@@ -4,7 +4,6 @@ import { Hero } from "@/components/sections/Hero";
 import { Pillars } from "@/components/sections/Pillars";
 import { ProgramCard } from "@/components/sections/ProgramCard";
 import { CtaBand } from "@/components/sections/CtaBand";
-import { WhatsNext } from "@/components/sections/WhatsNext";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { SmartImage } from "@/components/ui/SmartImage";
@@ -47,7 +46,7 @@ export default function HomePage() {
       {/* Experiences — image-rich, asymmetric */}
       <section className="container-wide py-12">
         <SectionHeading
-          kicker="Life at Drona Valley"
+          kicker="Life at Elden Heights"
           title={<>A childhood worth <span className="italic text-gold-foil">savouring</span></>}
           subtitle="Every day is a little adventure — rich with colour, kindness, curiosity and care."
         />
@@ -137,7 +136,7 @@ export default function HomePage() {
           <Reveal>
             <div className="relative mx-auto max-w-xs">
               <div className="overflow-hidden rounded-[1.8rem] border-4 border-white shadow-lux organic">
-                <SmartImage src="/images/dvpsowner.png" alt="A message from our Founder" tone="crimson" className="aspect-[3/4] w-full" />
+                <SmartImage src="/images/founder.png" alt="A message from our Founder" tone="crimson" className="aspect-[3/4] w-full" />
               </div>
               <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-crimson-rich px-5 py-2 text-center text-xs font-semibold text-ivory shadow-lux">
                 Head of School
@@ -147,20 +146,17 @@ export default function HomePage() {
           <Reveal delay={0.1}>
             <Quote className="h-10 w-10 text-gold/40" />
             <p className="mt-3 font-display text-xl font-medium leading-relaxed text-ink/85 sm:text-2xl">
-              “When a child walks through our gates, they don't just join a school — they join a family. Our new
-              partnership with {site.parent} means we can give your little one the warmest possible start, and a
-              future brighter than ever.”
+              “When a child walks through our gates, they don't just join a school — they join a family. With
+              the care and commitment of {site.society}, we give your little one the warmest possible start,
+              and a future brighter than ever.”
             </p>
             <div className="mt-6">
               <p className="font-display text-lg font-semibold text-crimson">With warmth,</p>
-              <p className="text-sm font-semibold text-ink/60">The Head of School · Drona Valley Public School</p>
+              <p className="text-sm font-semibold text-ink/60">The Head of School · {site.name}</p>
             </div>
           </Reveal>
         </div>
       </section>
-
-      {/* What's next — strategic */}
-      <WhatsNext />
 
       {/* Testimonials */}
       <section className="container-wide py-14">

@@ -6,9 +6,9 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { SmartImage } from "@/components/ui/SmartImage";
 
 export const metadata: Metadata = {
-  title: "Life @ Drona Valley",
+  title: "Life @ Elden Heights",
   description:
-    "Peek inside daily life at Drona Valley Public School — art, music, garden play, festivals, story-time and the everyday magic of early-years learning.",
+    "Peek inside daily life at The Elden Heights School Pre-Primary — art, music, garden play, festivals, story-time and the everyday magic of early-years learning.",
   alternates: { canonical: "/gallery" },
 };
 
@@ -33,10 +33,10 @@ export default function GalleryPage() {
   return (
     <>
       <PageHero
-        kicker="Life @ Drona Valley"
+        kicker="Life @ Elden Heights"
         title={<>A peek into our <span className="italic text-gold-foil">happy little world</span></>}
         subtitle="Paint-splattered hands, garden-muddy shoes and a whole lot of laughter. Here's a glimpse of the everyday magic our children make."
-        crumbs={[{ label: "Life @ Drona Valley" }]}
+        crumbs={[{ label: "Life @ Elden Heights" }]}
         tone="coral"
       />
 

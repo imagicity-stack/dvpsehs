@@ -1,4 +1,4 @@
-# Image Guide — Drona Valley Public School website
+# Image Guide — The Elden Heights School (Pre-Primary) website
 
 The site is designed around real photography, but **every image slot has a
 polished illustrated fallback** (a soft gradient + emoji panel) so the live
@@ -36,10 +36,10 @@ Aim for one cohesive look across every image:
 |---|---|---|---|
 | `hero-main.jpg` | Hero — main organic portrait | **4:5 portrait**, ~1000×1250 | A single delighted child mid-play (painting, blocks, giggling). The hero shot — make it your best. |
 | `hero-secondary.jpg` | Hero — small peeking tile | **1:1 square**, ~600×600 | Outdoor garden play / nature moment. |
-| `experience-art.jpg` | "Life at Drona Valley" tile (large) | 4:3 landscape, ~1200×900 | Messy, colourful art in action — painty hands. |
-| `experience-garden.jpg` | "Life at Drona Valley" tile | 1:1, ~800×800 | Child planting / watering in the garden. |
-| `experience-reading.jpg` | "Life at Drona Valley" tile | 1:1, ~800×800 | Cosy story-time / reading corner. |
-| `experience-music.jpg` | "Life at Drona Valley" tile | 4:3, ~1200×900 | Music & movement — instruments, dancing. |
+| `experience-art.jpg` | "Life at Elden Heights" tile (large) | 4:3 landscape, ~1200×900 | Messy, colourful art in action — painty hands. |
+| `experience-garden.jpg` | "Life at Elden Heights" tile | 1:1, ~800×800 | Child planting / watering in the garden. |
+| `experience-reading.jpg` | "Life at Elden Heights" tile | 1:1, ~800×800 | Cosy story-time / reading corner. |
+| `experience-music.jpg` | "Life at Elden Heights" tile | 4:3, ~1200×900 | Music & movement — instruments, dancing. |
 | `principal.jpg` | Head of School message | **4:5 portrait**, ~900×1125 | Warm portrait of the Head/Principal (smiling, approachable). |
 | `cta-visit.jpg` | "Book a visit" call-to-action | **4:5 portrait**, ~900×1125 | Parent + child on a happy campus tour. |
 
@@ -52,7 +52,7 @@ Aim for one cohesive look across every image:
 | `class-ukg.jpg` | Upper Kindergarten card (5–6 yrs) | 16:10, ~1000×625 | 5–6 year olds reading / presenting. |
 | `programs-banner.jpg` | Wide philosophy banner | **wide 21:9**, ~1600×700 | Group of children deep in joyful learning. |
 
-### Life @ Drona Valley — Gallery (`/gallery`)
+### Life @ Elden Heights — Gallery (`/gallery`)
 Mosaic wall. `gallery-art` and `gallery-music` are the **tall** tiles;
 `gallery-festivals` is the **wide** tile — pick your most dynamic shots for those.
 
@@ -92,7 +92,7 @@ Mosaic wall. `gallery-art` and `gallery-music` are the **tall** tiles;
 | Filename | Where | Notes |
 |---|---|---|
 | `public/og.svg` | Social share preview (Open Graph) | Already provided as SVG. Replace with `og.jpg` (1200×630) if you prefer a photo card — then update `app/layout.tsx` `openGraph.images`. |
-| Elden Heights logo | Header / footer crest | The crest is currently a faithful **inline SVG** (`components/brand/EldenHeightsLogo.tsx`) so it's always crisp. To use the official artwork instead, add `public/images/elden-heights-logo.png` and swap the `<EldenHeightsCrest/>` for a `next/image`. |
+| Elden Heights logo | Header / footer crest | The crest loads `public/images/ehs.png` (the official artwork) and falls back to a faithful **inline SVG** (`components/brand/EldenHeightsLogo.tsx`) if that file is missing. It's used as the main school logo everywhere. |
 
 ---
 

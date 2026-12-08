@@ -1,8 +1,8 @@
-# Drona Valley Public School
+# The Elden Heights School · Pre-Primary
 
-A playful-yet-luxury marketing website for **Drona Valley Public School** — the
-pre-primary now in **proud partnership with The Elden Heights School**, powered
-by **Duniz Eduserv**.
+A playful-yet-luxury marketing website for the pre-primary wing of
+**The Elden Heights School**, run by its parent society **Abhishtaa Gauri
+Foundation** and powered by **Duniz Eduserv**.
 
 Built with **Next.js (App Router) + TypeScript + Tailwind CSS**, designed for
 **Vercel** and the domain **`vsp.eldenheights.org`**.
@@ -115,7 +115,7 @@ and art-direction/AI prompts. Just add the files to `public/images/` and push.
 
 | File | What it controls |
 |---|---|
-| `lib/site.ts` | School name, phone, email, address, hours, social links, founding year, partnership wording. |
+| `lib/site.ts` | School name, phone, email, address, hours, social links, founding year, parent society (Abhishtaa Gauri Foundation). |
 | `lib/content.ts` | Classes, "why us" pillars, daily timeline, testimonials, stats, experiences. |
 | `lib/policies.ts` | The full text of all policy pages. |
 
@@ -136,10 +136,10 @@ and art-direction/AI prompts. Just add the files to `public/images/` and push.
   Nunito (body) — the high/low pairing that gives the "playful luxury" feel.
 - **Palette:** deep Elden-Heights crimson & gold as the luxury base, with a
   bright rainbow of playful accents.
-- The brand language (announcement marquee, the "what's next" section, the
-  co-branded header/footer) is intentionally crafted to make families feel a
-  warm new chapter is beginning with The Elden Heights School.
+- The Elden Heights crest is the single brand mark. The announcement bar,
+  header, footer and About page all name **Abhishtaa Gauri Foundation** as the
+  parent society that runs the school (set via `site.society` in `lib/site.ts`).
 
 ---
 
-© Drona Valley Public School. Powered by Duniz Eduserv.
+© The Elden Heights School · Run by Abhishtaa Gauri Foundation. Powered by Duniz Eduserv.

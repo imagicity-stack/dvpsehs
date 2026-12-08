@@ -4,7 +4,6 @@ import { PageHero } from "@/components/sections/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { Pillars } from "@/components/sections/Pillars";
-import { WhatsNext } from "@/components/sections/WhatsNext";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { EldenHeightsCrest } from "@/components/brand/EldenHeightsLogo";
 import { Duniz } from "@/components/brand/Duniz";
@@ -17,12 +16,12 @@ import { stats } from "@/lib/content";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Drona Valley Public School has joined hands with The Elden Heights School, powered by Duniz Eduserv. Discover our story, our values and what makes us special.",
+    "The Elden Heights School Pre-Primary is run by Abhishtaa Gauri Foundation and powered by Duniz Eduserv. Discover our story, our values and what makes us special.",
   alternates: { canonical: "/about" },
 };
 
 const journey: { icon: GlyphName; stage: string; grades: string; here: boolean; dest: boolean }[] = [
-  { icon: "preprimary", stage: "Pre-Primary", grades: "Drona Valley · Ages 2–6", here: true, dest: false },
+  { icon: "preprimary", stage: "Pre-Primary", grades: "Play to UKG · Ages 2–6", here: true, dest: false },
   { icon: "primary", stage: "Primary", grades: "Grades 1 – 5", here: false, dest: false },
   { icon: "middle", stage: "Middle School", grades: "Grades 6 – 8", here: false, dest: false },
   { icon: "senior", stage: "Senior School", grades: "Grades 9 – 12", here: false, dest: false },
@@ -35,7 +34,7 @@ export default function AboutPage() {
       <PageHero
         kicker="Our story"
         title={<>Big hearts. Little hands. <span className="text-crimson">Endless wonder.</span></>}
-        subtitle={`Since ${site.establishedYear}, we've been the place where children of The Elden Heights family take their very first steps into the joy of learning.`}
+        subtitle={`Since ${site.establishedYear}, we've been the place where children of The Elden Heights family take their very first steps into the joy of learning. Run by ${site.society}.`}
         crumbs={[{ label: "About Us" }]}
         tone="sunshine"
       />
@@ -50,15 +49,15 @@ export default function AboutPage() {
             </h2>
             <div className="mt-5 space-y-4 text-pretty text-ink/75">
               <p>
-                {site.shortName} began with a simple belief: that the earliest years are the most precious of
+                Our pre-primary began with a simple belief: that the earliest years are the most precious of
                 all. Long before worksheets and report cards, children need warmth, wonder and the freedom to
                 play their way into the world.
               </p>
               <p>
-                Now, through our proud new partnership with{" "}
-                <span className="font-semibold text-crimson">{site.parent}</span>, we carry that belief into a
-                bright new era — pairing heartfelt early teaching with one of the region's most respected names
-                in education. Powered by{" "}
+                Run by{" "}
+                <span className="font-semibold text-crimson">{site.society}</span>, {site.name} carries that
+                belief into every classroom — pairing heartfelt early teaching with one of the region's most
+                respected names in education. Powered by{" "}
                 <Duniz className="font-semibold" />, every detail is crafted with care.
               </p>
               <p>
@@ -73,7 +72,7 @@ export default function AboutPage() {
               <div className="overflow-hidden rounded-[2rem] border-4 border-white shadow-lux-lg organic-2">
                 <SmartImage
                   src="/images/about-story.jpg"
-                  alt="Children and teachers sharing a joyful moment at Drona Valley"
+                  alt="Children and teachers sharing a joyful moment at The Elden Heights School"
                   tone="sunshine"
                   className="aspect-[4/5] w-full"
                 />
@@ -81,7 +80,7 @@ export default function AboutPage() {
               <div className="absolute -bottom-5 -right-4 rotate-3 rounded-2xl bg-white px-4 py-3 shadow-lux flex items-center gap-3">
                 <div className="h-12 w-12 shrink-0 overflow-hidden rounded-full border-2 border-gold/40 shadow-sm">
                   <SmartImage
-                    src="/images/dvpsowner.png"
+                    src="/images/founder.png"
                     alt="Our Founder"
                     tone="crimson"
                     className="h-full w-full object-cover object-top"
@@ -155,7 +154,7 @@ export default function AboutPage() {
         <section className="bg-sunshine-light/30 py-16">
           <div className="container-wide">
             <SectionHeading
-              kicker="The Drona Valley difference"
+              kicker="The Elden Heights difference"
               title={<>Six little promises we keep <span className="text-sunshine-dark">every day</span></>}
             />
             <div className="mt-12">
@@ -166,8 +165,8 @@ export default function AboutPage() {
         <WaveDivider className="h-12 w-full text-sunshine-light/40" fill="#FFF1C9" flip />
       </div>
 
-      {/* The Elden Heights connection */}
-      <section id="elden-heights" className="container-wide scroll-mt-28 py-16">
+      {/* The parent society */}
+      <section id="our-society" className="container-wide scroll-mt-28 py-16">
         <div className="grid items-center gap-10 rounded-[2.5rem] border border-gold/15 bg-ivory/80 p-8 shadow-lux sm:p-12 lg:grid-cols-[1fr_1.4fr]">
           <Reveal>
             <div className="mx-auto max-w-xs">
@@ -176,28 +175,27 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={0.1}>
             <span className="label-kicker mb-4">
-              <Sprout className="h-3.5 w-3.5" /> Part of something bigger
+              <Sprout className="h-3.5 w-3.5" /> Our parent society
             </span>
             <h2 className="font-display text-balance text-3xl font-semibold leading-tight sm:text-4xl">
-              In partnership with The Elden Heights School
+              Run by {site.society}
             </h2>
             <p className="mt-4 text-pretty text-ink/75">
-              We've joined hands with{" "}
-              <a href={site.parentUrl} target="_blank" rel="noreferrer" className="link-underline">
-                {site.parent}
+              <a href={site.mainUrl} target="_blank" rel="noreferrer" className="link-underline">
+                {site.name}
               </a>{" "}
-              — one of the region's most respected names in education. For decades, Elden Heights has been known
-              for academic excellence, strength of character and a deep culture of care, all carried in a motto
-              the whole community holds dear:{" "}
-              <span className="font-semibold italic text-crimson">"{site.parentMotto}."</span>
+              is run by <span className="font-semibold text-crimson">{site.society}</span>, the parent society
+              behind the school. Elden Heights is known for academic excellence, strength of character and a deep
+              culture of care, all carried in a motto the whole community holds dear:{" "}
+              <span className="font-semibold italic text-crimson">"{site.motto}."</span>
             </p>
             <p className="mt-3 text-pretty text-ink/75">
-              For our families, this partnership means something wonderful: real continuity. The warmth and
-              values your child meets in our Play class are the very same ones that will guide them through
-              every grade that follows — all the way to a proud Class 12 graduation.
+              For our families, this means something wonderful: real continuity. The warmth and values your child
+              meets in our Play class are the very same ones that will guide them through every grade that
+              follows — all the way to a proud Class 12 graduation.
             </p>
             <a
-              href={site.parentUrl}
+              href={site.mainUrl}
               target="_blank"
               rel="noreferrer"
               className="mt-6 inline-flex items-center gap-1.5 font-fun text-sm font-semibold text-crimson transition hover:text-gold-dark"
@@ -216,7 +214,7 @@ export default function AboutPage() {
           <SectionHeading
             kicker="One admission · all the way to Class 12"
             title={<>From first steps to a <span className="italic text-gold-foil">Class 12 graduate</span></>}
-            subtitle="When your little one joins Drona Valley, they step onto a seamless pathway with The Elden Heights School — no nerve-wracking school hunts at age six, no re-admission scramble. Just one warm family, all the way through."
+            subtitle="When your little one joins our pre-primary, they step onto a seamless pathway through The Elden Heights School — no nerve-wracking school hunts at age six, no re-admission scramble. Just one warm family, all the way through."
           />
 
           <div className="mt-14 flex flex-col items-stretch gap-3 lg:flex-row">
@@ -258,9 +256,6 @@ export default function AboutPage() {
           </p>
         </div>
       </section>
-
-      {/* What's next — strategic anchor target */}
-      <WhatsNext />
 
       <CtaBand
         title="Come and feel it for yourself"

@@ -11,7 +11,8 @@ import {
   Settings,
   ExternalLink,
 } from "lucide-react";
-import { DvpsMark } from "@/components/brand/DvpsLogo";
+import { EldenHeightsCrest } from "@/components/brand/EldenHeightsLogo";
+import { site } from "@/lib/site";
 import { PortalGuard } from "@/components/portal/PortalGuard";
 import { useAuth } from "@/components/portal/AuthProvider";
 
@@ -54,11 +55,11 @@ function Dashboard() {
       <header className="flex flex-col gap-4 border-b border-white/10 pb-6 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-3">
           <div className="grid h-12 w-12 place-items-center rounded-2xl bg-ivory/95 shadow-lux">
-            <DvpsMark className="h-8 w-8" />
+            <EldenHeightsCrest className="h-9 w-9" withBanner={false} />
           </div>
           <div>
             <p className="font-display text-lg font-semibold text-ivory">Superadmin Portal</p>
-            <p className="text-xs text-ivory/55">Drona Valley Public School</p>
+            <p className="text-xs text-ivory/55">{site.name} · {site.society}</p>
           </div>
         </div>
         <div className="flex items-center gap-3">

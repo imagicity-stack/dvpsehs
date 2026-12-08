@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, Phone, ArrowUpRight } from "lucide-react";
-import { DvpsLogo } from "@/components/brand/DvpsLogo";
+import { SchoolLogo } from "@/components/brand/SchoolLogo";
 import { EldenHeightsCrest } from "@/components/brand/EldenHeightsLogo";
 import { primaryNav, site } from "@/lib/site";
 
@@ -42,7 +42,7 @@ export function Header() {
         <div className="container-wide flex h-[74px] items-center gap-4">
           {/* Logo */}
           <div className="flex shrink-0 items-center">
-            <DvpsLogo />
+            <SchoolLogo />
           </div>
 
           {/* Centered nav */}
@@ -100,14 +100,14 @@ export function Header() {
         <div className="fixed inset-0 top-[74px] z-40 overflow-y-auto bg-cream/98 backdrop-blur-xl lg:hidden">
           <div className="container-page py-6">
             <a
-              href={site.parentUrl}
+              href={site.mainUrl}
               target="_blank"
               rel="noreferrer"
               className="mb-5 flex items-center gap-3 rounded-3xl border border-gold/25 bg-white/70 p-4"
             >
               <EldenHeightsCrest className="h-11 w-11 shrink-0" withBanner={false} />
               <p className="text-sm font-semibold leading-snug text-ink/70">
-                In proud partnership with <span className="text-crimson">The Elden Heights School</span>
+                Run by <span className="text-crimson">{site.society}</span>
                 <span className="mt-0.5 flex items-center gap-1 text-xs font-bold text-gold-dark">
                   eldenheights.org <ArrowUpRight className="h-3 w-3" />
                 </span>
